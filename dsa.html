@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSA Mastery Sheet | CareerUp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .page-header {
+            padding: 140px 0 60px;
+            text-align: center;
+            background: linear-gradient(180deg, rgba(236, 72, 153, 0.05) 0%, transparent 100%);
+        }
+
+        .stats-bar {
+            background: var(--bg-card);
+            padding: 20px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 800;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .topic-section {
+            margin-bottom: 40px;
+        }
+
+        .topic-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .problem-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .problem-table th {
+            text-align: left;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            padding: 12px;
+            font-weight: 500;
+        }
+
+        .problem-table td {
+            padding: 15px 12px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .problem-table tr:hover {
+            background: var(--glass);
+        }
+
+        .diff-tag {
+            font-size: 0.75rem;
+            padding: 2px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+
+        .diff-easy {
+            color: #10b981;
+            background: rgba(16, 185, 129, 0.1);
+        }
+
+        .diff-medium {
+            color: #f59e0b;
+            background: rgba(245, 158, 11, 0.1);
+        }
+
+        .diff-hard {
+            color: #ef4444;
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        .solve-check {
+            cursor: pointer;
+            width: 20px;
+            height: 20px;
+            accent-color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap" class="gradient-text"></i>
+                <span>CareerUp<span class="gradient-text">WithVikram</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="preparation.html">Preparation</a></li>
+                <li><a href="dsa.html" class="active">DSA Sheet</a></li>
+                <li><a href="companies.html">Companies</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Theme toggle will be injected here -->
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header class="page-header">
+            <div class="container">
+                <h1 style="margin-bottom: 15px;">DSA <span class="gradient-text">Mastery</span> Sheet</h1>
+                <p style="color: var(--text-muted);">Master Data Structures & Algorithms with our curated, topic-wise
+                    collection of must-solve problems.</p>
+            </div>
+        </header>
+
+        <section class="container" style="padding-bottom: 100px;">
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <span class="stat-value" id="totalSolved">0</span>
+                    <span class="stat-label">Problems Solved</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">450+</span>
+                    <span class="stat-label">Total Problems</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value" id="progressPercent">0%</span>
+                    <span class="stat-label">Completion</span>
+                </div>
+            </div>
+
+            <div id="dsaContent">
+                <!-- Topics will be injected here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Extended DSA Data for Sheet
+        const dsaSheetData = {
+            "Step 1: Arrays": [
+                { id: 1, title: "Largest Element in Array", difficulty: "Easy", solved: false, link: "#" },
+                { id: 2, title: "Second Largest without Sorting", difficulty: "Easy", solved: false, link: "#" },
+                { id: 3, title: "Check if Array is Sorted", difficulty: "Easy", solved: false, link: "#" },
+                { id: 4, title: "Remove Duplicates from Sorted Array", difficulty: "Easy", solved: false, link: "#" },
+                { id: 5, title: "Move Zeros to End", difficulty: "Medium", solved: false, link: "#" }
+            ],
+            "Step 2: Linked Lists": [
+                { id: 6, title: "Linked List Insertion", difficulty: "Easy", solved: false, link: "#" },
+                { id: 7, title: "Reverse a Linked List", difficulty: "Medium", solved: false, link: "#" },
+                { id: 8, title: "Find Middle Element", difficulty: "Easy", solved: false, link: "#" }
+            ]
+        };
+
+        const dsaContainer = document.getElementById('dsaContent');
+
+        function updateStats() {
+            const allChecks = document.querySelectorAll('.solve-check');
+            const checked = document.querySelectorAll('.solve-check:checked');
+            document.getElementById('totalSolved').innerText = checked.length;
+            const percent = allChecks.length > 0 ? Math.round((checked.length / allChecks.length) * 100) : 0;
+            document.getElementById('progressPercent').innerText = percent + "%";
+        }
+
+        function renderDsaSheet() {
+            dsaContainer.innerHTML = Object.entries(dsaSheetData).map(([topic, problems]) => `
+                <div class="topic-section">
+                    <div class="topic-header">
+                        <h2>${topic}</h2>
+                        <span style="color: var(--text-muted); font-size: 0.9rem;">${problems.length} Problems</span>
+                    </div>
+                    <div class="card" style="padding: 0; overflow: hidden;">
+                        <table class="problem-table">
+                            <thead>
+                                <tr>
+                                    <th width="80">Status</th>
+                                    <th>Problem Name</th>
+                                    <th width="120">Difficulty</th>
+                                    <th width="100">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                ${problems.map(p => `
+                                    <tr>
+                                        <td><input type="checkbox" class="solve-check" data-id="${p.id}" ${localStorage.getItem('dsa_' + p.id) ? 'checked' : ''}></td>
+                                        <td style="font-weight: 500;">${p.title}</td>
+                                        <td><span class="diff-tag diff-${p.difficulty.toLowerCase()}">${p.difficulty}</span></td>
+                                        <td><a href="${p.link}" target="_blank" style="color: var(--primary); font-weight: 600;">Solve <i data-lucide="external-link" style="width: 14px; vertical-align: middle;"></i></a></td>
+                                    </tr>
+                                `).join('')}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            `).join('');
+
+            // Re-init icons
+            lucide.createIcons();
+
+            // Add listeners to checkboxes
+            document.querySelectorAll('.solve-check').forEach(check => {
+                check.addEventListener('change', (e) => {
+                    const id = e.target.dataset.id;
+                    if (e.target.checked) {
+                        localStorage.setItem('dsa_' + id, 'true');
+                    } else {
+                        localStorage.removeItem('dsa_' + id);
+                    }
+                    updateStats();
+                });
+            });
+
+            updateStats();
+        }
+
+        renderDsaSheet();
+    </script>
+</body>
+
+</html>

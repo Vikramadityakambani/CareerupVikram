@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preparation Hub | CareerUp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .prep-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            padding: 140px 0 100px;
+        }
+
+        .prep-card {
+            display: flex;
+            gap: 24px;
+            align-items: flex-start;
+            padding: 40px;
+        }
+
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .prep-card h2 {
+            margin-bottom: 15px;
+        }
+
+        .prep-card p {
+            color: var(--text-muted);
+            margin-bottom: 25px;
+        }
+
+        .topic-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .topic-list li {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .topic-list li i {
+            width: 14px;
+            color: var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap" class="gradient-text"></i>
+                <span>CareerUp<span class="gradient-text">WithVikram</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="preparation.html" class="active">Preparation</a></li>
+                <li><a href="dsa.html">DSA Sheet</a></li>
+                <li><a href="companies.html">Companies</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Theme toggle will be injected here -->
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="prep-grid">
+            <div class="card prep-card">
+                <div class="icon-box" style="background: rgba(99, 102, 241, 0.1); color: var(--primary);">
+                    <i data-lucide="brain"></i>
+                </div>
+                <div>
+                    <h2>Aptitude Prep</h2>
+                    <p>Quantitative, Logical Reasoning, and Verbal ability tests for campus placements and off-campus
+                        roles.</p>
+                    <ul class="topic-list">
+                        <li><i data-lucide="check-circle"></i> Number System</li>
+                        <li><i data-lucide="check-circle"></i> Probability</li>
+                        <li><i data-lucide="check-circle"></i> Time & Work</li>
+                        <li><i data-lucide="check-circle"></i> Percentages</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" style="margin-top: 30px;">Practice Now</a>
+                </div>
+            </div>
+
+            <div class="card prep-card">
+                <div class="icon-box" style="background: rgba(236, 72, 153, 0.1); color: var(--secondary);">
+                    <i data-lucide="cpu"></i>
+                </div>
+                <div>
+                    <h2>Technical Notes</h2>
+                    <p>Core CS fundamentals including Operating Systems, DBMS, Networking, and OOPS concepts.</p>
+                    <ul class="topic-list">
+                        <li><i data-lucide="check-circle"></i> SQL Queries</li>
+                        <li><i data-lucide="check-circle"></i> Normalization</li>
+                        <li><i data-lucide="check-circle"></i> Memory Mgmt</li>
+                        <li><i data-lucide="check-circle"></i> OOP Concepts</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" style="margin-top: 30px;">Read Notes</a>
+                </div>
+            </div>
+
+            <div class="card prep-card">
+                <div class="icon-box" style="background: rgba(16, 185, 129, 0.1); color: #10b981;">
+                    <i data-lucide="users"></i>
+                </div>
+                <div>
+                    <h2>HR Interview</h2>
+                    <p>Be ready for the common HR round questions with our expert answers and behavior guidelines.</p>
+                    <ul class="topic-list">
+                        <li><i data-lucide="check-circle"></i> Intro Tips</li>
+                        <li><i data-lucide="check-circle"></i> Salary Disc.</li>
+                        <li><i data-lucide="check-circle"></i> Future Goals</li>
+                        <li><i data-lucide="check-circle"></i> Why Us?</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline" style="margin-top: 30px;">Get Ready</a>
+                </div>
+            </div>
+
+            <div class="card prep-card">
+                <div class="icon-box" style="background: rgba(59, 130, 246, 0.1); color: #3b82f6;">
+                    <i data-lucide="terminal"></i>
+                </div>
+                <div>
+                    <h2>Coding Patterns</h2>
+                    <p>Learn the most common coding patterns found in competitive programming and interview rounds.</p>
+                    <ul class="topic-list">
+                        <li><i data-lucide="check-circle"></i> Two Pointers</li>
+                        <li><i data-lucide="check-circle"></i> Sliding Window</li>
+                        <li><i data-lucide="check-circle"></i> Fast & Slow</li>
+                        <li><i data-lucide="check-circle"></i> BFS/DFS</li>
+                    </ul>
+                    <a href="dsa.html" class="btn btn-outline" style="margin-top: 30px;">View Patterns</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>

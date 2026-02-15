@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal | CareerUp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .search-section {
+            padding: 120px 0 40px;
+            background: linear-gradient(180deg, rgba(99, 102, 241, 0.05) 0%, transparent 100%);
+        }
+
+        .search-bar {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            display: flex;
+            gap: 15px;
+        }
+
+        .search-input-wrapper {
+            flex: 1;
+            position: relative;
+        }
+
+        .search-input-wrapper i {
+            position: absolute;
+            left: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        .search-bar input {
+            width: 100%;
+            padding: 15px 15px 15px 45px;
+            border-radius: var(--radius);
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            font-size: 1rem;
+        }
+
+        .job-grid {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .filters {
+            position: sticky;
+            top: 100px;
+            height: fit-content;
+        }
+
+        .filter-group {
+            margin-bottom: 30px;
+        }
+
+        .filter-group h4 {
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+        }
+
+        .filter-option {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            color: var(--text-main);
+            font-size: 0.95rem;
+            cursor: pointer;
+        }
+
+        .filter-option input {
+            accent-color: var(--primary);
+        }
+
+        .job-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .job-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .job-info {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .company-logo {
+            width: 60px;
+            height: 60px;
+            border-radius: 12px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .job-tags {
+            display: flex;
+            gap: 8px;
+            margin-top: 10px;
+        }
+
+        .tag {
+            padding: 4px 12px;
+            background: var(--glass);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap" class="gradient-text"></i>
+                <span>CareerUp<span class="gradient-text">WithVikram</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html" class="active">Jobs</a></li>
+                <li><a href="preparation.html">Preparation</a></li>
+                <li><a href="dsa.html">DSA Sheet</a></li>
+                <li><a href="companies.html">Companies</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#" class="btn btn-primary">Post a Job</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="search-section">
+            <div class="container">
+                <div class="search-bar">
+                    <div class="search-input-wrapper">
+                        <i data-lucide="search"></i>
+                        <input type="text" id="jobSearch" placeholder="Search for jobs, companies, or keywords...">
+                    </div>
+                    <button class="btn btn-primary">Search Jobs</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" style="padding-bottom: 100px;">
+            <div class="job-grid">
+                <aside class="filters">
+                    <div class="filter-group">
+                        <h4>Job Type</h4>
+                        <label class="filter-option"><input type="checkbox" checked> Full-time</label>
+                        <label class="filter-option"><input type="checkbox"> Part-time</label>
+                        <label class="filter-option"><input type="checkbox"> Contract</label>
+                        <label class="filter-option"><input type="checkbox"> Internship</label>
+                    </div>
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <label class="filter-option"><input type="checkbox" checked> Software Engineering</label>
+                        <label class="filter-option"><input type="checkbox"> Data Science</label>
+                        <label class="filter-option"><input type="checkbox"> Product Management</label>
+                        <label class="filter-option"><input type="checkbox"> Design</label>
+                    </div>
+                    <div class="filter-group">
+                        <h4>Remote</h4>
+                        <label class="filter-option"><input type="radio" name="remote" checked> Any</label>
+                        <label class="filter-option"><input type="radio" name="remote"> Remote Only</label>
+                    </div>
+                </aside>
+
+                <div class="job-list" id="jobList">
+                    <!-- Jobs will be injected here by JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Sample Job Data
+        const mockJobs = [
+            { id: 1, title: "Software Engineer", company: "Google", location: "Bangalore", salary: "$120k - $180k", tags: ["Full-time", "Remote"], logo: "G" },
+            { id: 2, title: "Full Stack Developer", company: "Microsoft", location: "Hyderabad", salary: "$110k - $160k", tags: ["Full-time", "Hybrid"], logo: "M" },
+            { id: 3, title: "Frontend Developer", company: "Amazon", location: "Pune", salary: "$90k - $140k", tags: ["Contract", "On-site"], logo: "A" }
+        ];
+
+        // Render jobs
+        const jobListContainer = document.getElementById('jobList');
+
+        function renderJobs(jobs) {
+            // Show skeletons first
+            jobListContainer.innerHTML = Array(3).fill(getSkeletonCard()).join('');
+
+            // Simulate loading delay for effect
+            setTimeout(() => {
+                jobListContainer.innerHTML = jobs.map(job => `
+                    <div class="card job-card">
+                        <div class="job-info">
+                            <div class="company-logo">${job.logo}</div>
+                            <div>
+                                <h3>${job.title}</h3>
+                                <p style="color: var(--text-muted); font-size: 0.9rem;">${job.company} &bull; ${job.location}</p>
+                                <div class="job-tags">
+                                    ${job.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
+                                </div>
+                            </div>
+                        </div>
+                        <div style="text-align: right;">
+                            <p style="font-weight: 700; color: var(--text-main); margin-bottom: 10px;">${job.salary}</p>
+                            <a href="#" class="btn btn-outline" style="padding: 8px 16px; font-size:0.85rem;">View Details</a>
+                        </div>
+                    </div>
+                `).join('');
+            }, 800);
+        }
+
+        renderJobs(mockJobs);
+
+        // Simple search functionality
+        document.getElementById('jobSearch').addEventListener('input', (e) => {
+            const query = e.target.value.toLowerCase();
+            const filtered = mockJobs.filter(job =>
+                job.title.toLowerCase().includes(query) ||
+                job.company.toLowerCase().includes(query)
+            );
+            renderJobs(filtered);
+        });
+    </script>
+</body>
+
+</html>

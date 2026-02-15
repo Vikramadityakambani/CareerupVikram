@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerUp | Job Portal & DSA Preparation</title>
+    <meta name="description"
+        content="One-stop portal for job seeking and comprehensive interview preparation. DSA sheets, Aptitude, Technical notes and more.">
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap" class="gradient-text"></i>
+                <span>CareerUp<span class="gradient-text">WithVikram</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="preparation.html">Preparation</a></li>
+                <li><a href="dsa.html">DSA Sheet</a></li>
+                <li><a href="companies.html">Companies</a></li>
+
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-primary">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="padding: 160px 0 80px; text-align: center; position: relative; overflow: hidden;">
+            <video autoplay muted loop playsinline class="hero-video">
+                <source src="hero-bg.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="container" style="position: relative; z-index: 1;">
+                <h1 style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 24px; line-height: 1.1;">
+                    Your Path to <span class="gradient-text">Greatness</span> <br> Starts Here by Vikramaditya
+                </h1>
+                <p style="color: var(--text-muted); font-size: 1.25rem; max-width: 700px; margin: 0 auto 40px;">
+                    The all-in-one platform to find your dream job and master the skills to get it. From DSA sheets to
+                    company hiring patterns.
+                </p>
+                <div style="display: flex; gap: 20px; justify-content: center;">
+                    <a href="jobs.html" class="btn btn-primary">
+                        Browse Jobs <i data-lucide="arrow-right" style="width: 18px;"></i>
+                    </a>
+                    <a href="preparation.html" class="btn btn-outline">
+                        Start Preparing
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section style="padding: 80px 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+                    <div class="card">
+                        <i data-lucide="briefcase" style="color: var(--primary); margin-bottom: 20px;"></i>
+                        <h3>Job Portal</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Find the latest openings across top tech
+                            companies from startups to MAANG.</p>
+                        <a href="jobs.html"
+                            style="display: block; margin-top: 20px; color: var(--primary); font-weight: 600;">Explore
+                            Jobs &rarr;</a>
+                    </div>
+                    <div class="card">
+                        <i data-lucide="code-2" style="color: var(--secondary); margin-bottom: 20px;"></i>
+                        <h3>DSA Preparation</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Topic-wise curated DSA sheets with
+                            practice problems and detailed solutions.</p>
+                        <a href="dsa.html"
+                            style="display: block; margin-top: 20px; color: var(--secondary); font-weight: 600;">View
+                            DSA Sheet &rarr;</a>
+                    </div>
+                    <div class="card">
+                        <i data-lucide="building-2" style="color: #10b981; margin-bottom: 20px;"></i>
+                        <h3>Company Guides</h3>
+                        <p style="color: var(--text-muted); margin-top: 10px;">Exam patterns, syllabus, and eligibility
+                            criteria for over 50+ top companies.</p>
+                        <a href="companies.html"
+                            style="display: block; margin-top: 20px; color: #10b981; font-weight: 600;">Learn More
+                            &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preparation Categories -->
+        <section style="padding: 80px 0; background: var(--glass);">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 50px;">Complete Preparation Kit</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px;">
+                    <a href="preparation.html?cat=aptitude" class="card" style="text-align: center;">
+                        <i data-lucide="brain" style="margin: 0 auto 15px; width: 32px; height: 32px;"></i>
+                        <h4>Aptitude</h4>
+                    </a>
+                    <a href="preparation.html?cat=technical" class="card" style="text-align: center;">
+                        <i data-lucide="cpu" style="margin: 0 auto 15px; width: 32px; height: 32px;"></i>
+                        <h4>Technical</h4>
+                    </a>
+                    <a href="preparation.html?cat=dsa" class="card" style="text-align: center;">
+                        <i data-lucide="terminal" style="margin: 0 auto 15px; width: 32px; height: 32px;"></i>
+                        <h4>DSA Problems</h4>
+                    </a>
+                    <a href="preparation.html?cat=hr" class="card" style="text-align: center;">
+                        <i data-lucide="users" style="margin: 0 auto 15px; width: 32px; height: 32px;"></i>
+                        <h4>HR Interview</h4>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 20px;">
+                        <i data-lucide="zap" class="gradient-text"></i>
+                        <span>Career<span class="gradient-text">Up</span></span>
+                    </a>
+                    <p style="color: var(--text-muted);">Empowering the next generation of tech talent through curated
+                        resources and opportunities.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="jobs.html">Job Board</a></li>
+                        <li><a href="dsa.html">DSA Sheet</a></li>
+                        <li><a href="companies.html">Company Guides</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Preparation</h4>
+                    <ul>
+                        <li><a href="preparation.html?cat=aptitude">Aptitude</a></li>
+                        <li><a href="preparation.html?cat=technical">Technical</a></li>
+                        <li><a href="preparation.html?cat=hr">HR Prep</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Social</h4>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/vikramaditya-kambani-17505a335/"
+                                target="_blank">LinkedIn</a></li>
+                        <li><a href="https://github.com/Vikramadityakambani" target="_blank">GitHub</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 CareerUp Platform. Built with &hearts; for developers.
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

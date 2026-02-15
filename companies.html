@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Guides | CareerUp</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 24px;
+            padding: 140px 0 100px;
+        }
+
+        .comp-card {
+            padding: 30px;
+        }
+
+        .comp-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .comp-logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: white;
+        }
+
+        .process-step {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .process-step i {
+            width: 14px;
+            color: var(--secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html" class="logo">
+                <i data-lucide="zap" class="gradient-text"></i>
+                <span>CareerUp<span class="gradient-text">WithVikram</span></span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html">Jobs</a></li>
+                <li><a href="preparation.html">Preparation</a></li>
+                <li><a href="dsa.html">DSA Sheet</a></li>
+                <li><a href="companies.html" class="active">Companies</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+            <div class="nav-actions">
+                <!-- Theme toggle will be injected here -->
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header style="text-align: center; padding-top: 140px;">
+            <h1>Company <span class="gradient-text">Hiring</span> Patterns</h1>
+            <p style="color: var(--text-muted); margin-top: 15px;">Unlock the recruitment process of top tech companies.
+            </p>
+        </header>
+
+        <div class="company-grid">
+            <div class="card comp-card">
+                <div class="comp-header">
+                    <div class="comp-logo" style="background: #4285F4;">G</div>
+                    <div>
+                        <h3>Google</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">SDE Roles</p>
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Hiring Process:</p>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> Online Assessment</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> 3-4 Technical Rounds</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> Googleyness Round</div>
+                </div>
+                <a href="#" class="btn btn-outline" style="width: 100%; justify-content: center;">View Syllabus</a>
+            </div>
+
+            <div class="card comp-card">
+                <div class="comp-header">
+                    <div class="comp-logo" style="background: #00A4EF;">M</div>
+                    <div>
+                        <h3>Microsoft</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">SWE Roles</p>
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Hiring Process:</p>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> Codility Test</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> 4 Technical Interviews</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> AA Round</div>
+                </div>
+                <a href="#" class="btn btn-outline" style="width: 100%; justify-content: center;">View Syllabus</a>
+            </div>
+
+            <div class="card comp-card">
+                <div class="comp-header">
+                    <div class="comp-logo" style="background: #FF9900;">A</div>
+                    <div>
+                        <h3>Amazon</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">SDE-I & II</p>
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Hiring Process:</p>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> OA (Coding + Work Style)</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> 3-4 Technical SDE rounds</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> Leadership Principles</div>
+                </div>
+                <a href="#" class="btn btn-outline" style="width: 100%; justify-content: center;">View Syllabus</a>
+            </div>
+
+            <div class="card comp-card">
+                <div class="comp-header">
+                    <div class="comp-logo" style="background: #006400;">T</div>
+                    <div>
+                        <h3>TCS</h3>
+                        <p style="font-size: 0.8rem; color: var(--text-muted);">Ninja & Digital</p>
+                    </div>
+                </div>
+                <div style="margin-bottom: 20px;">
+                    <p style="font-size: 0.9rem; font-weight: 600; margin-bottom: 10px;">Hiring Process:</p>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> TCS NQT Exam</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> Technical Interview</div>
+                    <div class="process-step"><i data-lucide="chevron-right"></i> HR/MR Round</div>
+                </div>
+                <a href="#" class="btn btn-outline" style="width: 100%; justify-content: center;">View Syllabus</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+
+</html>
